@@ -87,8 +87,12 @@ Wasmtime is not bundled or republished. Pannonico selects official Wasmtime
 51.0.0 under `Apache-2.0 WITH LLVM-exception`; see
 <https://github.com/bytecodealliance/wasmtime/releases/tag/v51.0.0>.
 
-The plugin is available without charge. Pannonico product use remains subject
-to the licenses included with the release.
+New releases use Sustainable Commercial License 1.0. You may use Free features for commercial
+work if your business or freelance practice had less than USD 10,000 in total
+turnover in its last completed financial year. At USD 10,000 or more, or to use
+any Pro feature, you need a paid Pro license. You can also buy Pro to support
+the project. Previously published betas keep the terms supplied with them.
+Read [Sustainable Commercial License 1.0](https://github.com/vx-rs/pannonico-jetbrains/blob/master/LICENSE).
 
 Read [SUPPORT.md](SUPPORT.md) before filing a
 [JetBrains plugin issue](https://github.com/vx-rs/pannonico-jetbrains/issues).
