@@ -2,6 +2,10 @@
 
 ## Release history
 
+### Unreleased
+
+- Include Sustainable Commercial License 1.0 in the plugin and use it as the Marketplace EULA. Identify Vladimir Jovanović as the plugin vendor.
+
 ### 0.8.0
 
 - Select Pannonico LSP 0.8.0 and Wasmtime 51.0.0.
