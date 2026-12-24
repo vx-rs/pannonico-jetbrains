@@ -4,6 +4,10 @@
 
 ### Unreleased
 
+### 0.9.0
+
+- Select Pannonico LSP 0.9.0 and retain Wasmtime 51.0.0. Keep build 262
+  as the minimum with no upper installation limit.
 - Include Sustainable Commercial License 1.0 in the plugin and use it as the Marketplace EULA. Identify Vladimir Jovanović as the plugin vendor.
 
 ### 0.8.0
